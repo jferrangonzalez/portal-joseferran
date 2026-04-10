@@ -31,7 +31,7 @@ function calcDistributionPercent(drops: number): number {
 
 export default function App() {
   const seedById = useMemo(() => byId(VALUE_SEEDS), [])
-  const persisted = useMemo(loadState, [])
+  const persisted = useMemo(() => loadState(), [])
 
   const [selectedIds, setSelectedIds] = useState<string[]>(persisted?.selectedIds ?? [])
   const [rounds, setRounds] = useState<Round[]>(persisted?.rounds ?? [])

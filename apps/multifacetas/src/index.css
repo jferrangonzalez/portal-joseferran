@@ -1,4 +1,4 @@
-*,
+﻿*,
 *::before,
 *::after {
   box-sizing: border-box;
@@ -33,4 +33,24 @@ html, body, #root {
 
 body {
   margin: 0;
+}
+
+.portal-back-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 9999;
+  text-decoration: none;
+  color: #f4fbff;
+  background: rgba(12, 20, 40, 0.74);
+  border: 1px solid rgba(167, 199, 255, 0.55);
+  padding: 0.36rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  backdrop-filter: blur(6px);
+}
+
+.portal-back-link:hover {
+  background: rgba(26, 44, 80, 0.9);
 }

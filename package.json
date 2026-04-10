@@ -1,0 +1,14 @@
+{
+  "name": "portal-joseferran-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "npm run dev:all",
+    "dev:all": "concurrently -n portal,multifacetas,jardin,brujula,rio,laberinto,puente,tormenta,limites,reloj -c cyan,magenta,green,blue,yellow,white,red,gray,brightBlue,brightMagenta \"npm --prefix apps/portal run dev\" \"npm --prefix apps/multifacetas run dev\" \"npm --prefix apps/jardin-valores run dev\" \"npm --prefix apps/brujula-valores run dev\" \"npm --prefix apps/rio-del-duelo run dev\" \"npm --prefix apps/laberinto-ruminante run dev\" \"npm --prefix apps/puente-palabras run dev\" \"npm --prefix apps/tormenta-interior run dev\" \"npm --prefix apps/jardin-limites run dev\" \"npm --prefix apps/reloj-arena-emocional run dev\"",
+    "build:all": "npm --prefix apps/portal run build && npm --prefix apps/multifacetas run build && npm --prefix apps/jardin-valores run build && npm --prefix apps/brujula-valores run build && npm --prefix apps/rio-del-duelo run build && npm --prefix apps/laberinto-ruminante run build && npm --prefix apps/puente-palabras run build && npm --prefix apps/tormenta-interior run build && npm --prefix apps/jardin-limites run build && npm --prefix apps/reloj-arena-emocional run build",
+    "lint:all": "npm --prefix apps/portal run lint && npm --prefix apps/multifacetas run lint && npm --prefix apps/jardin-valores run lint && npm --prefix apps/brujula-valores run lint && npm --prefix apps/rio-del-duelo run lint && npm --prefix apps/laberinto-ruminante run lint && npm --prefix apps/puente-palabras run lint && npm --prefix apps/tormenta-interior run lint && npm --prefix apps/jardin-limites run lint && npm --prefix apps/reloj-arena-emocional run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

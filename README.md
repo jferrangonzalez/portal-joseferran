@@ -14,7 +14,21 @@
 - `multifacetas` copiada desde `C:\www\personal\multifacetas`
 - scaffold inicial de `portal` creado con React + TypeScript + Vite + Router
 
-## Arranque rapido
+## Arranque unico (todas las apps)
+
+```bash
+cd C:\www\personal\portal-joseferran
+npm install
+npm run dev
+```
+
+Esto levanta portal + todas las tools en sus puertos de desarrollo.
+
+Nota:
+- Todas las subapps muestran `Volver al panel` en la esquina superior izquierda.
+- Puedes sobreescribir el destino con `VITE_PORTAL_HOME_URL` si no usas `http://localhost:5173`.
+
+## Arranque rapido (solo portal)
 
 ```bash
 cd C:\www\personal\portal-joseferran\apps\portal
@@ -22,7 +36,9 @@ npm install
 npm run dev
 ```
 
-Para flujo local completo (2 terminales):
+## Arranque por app (opcional)
+
+Para levantar solo una app concreta:
 
 ```bash
 cd C:\www\personal\portal-joseferran\apps\multifacetas

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap');
 
 :root {
   color-scheme: dark;
@@ -27,4 +27,24 @@ h1,
 h2,
 h3 {
   font-family: 'Fraunces', Georgia, serif;
+}
+
+.portal-back-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 9999;
+  text-decoration: none;
+  color: #f4fbff;
+  background: rgba(12, 20, 40, 0.74);
+  border: 1px solid rgba(167, 199, 255, 0.55);
+  padding: 0.36rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  backdrop-filter: blur(6px);
+}
+
+.portal-back-link:hover {
+  background: rgba(26, 44, 80, 0.9);
 }

@@ -1,0 +1,10 @@
+[
+  { "left": "estabilidad", "right": "exploracion", "prompt": "¿Que necesitas mas esta semana: base segura o abrir terreno nuevo?" },
+  { "left": "autonomia", "right": "lealtad", "prompt": "¿Priorizar tu criterio o sostener compromiso con otros?" },
+  { "left": "liderazgo", "right": "amistad", "prompt": "¿Impulsar resultados o cuidar vinculos?" },
+  { "left": "orden", "right": "creatividad", "prompt": "¿Estructura o experimentacion?" },
+  { "left": "contribucion", "right": "disfrute", "prompt": "¿Aportar hacia afuera o recargar energia propia?" },
+  { "left": "justicia", "right": "amor", "prompt": "¿Regla universal o excepcion por cercania afectiva?" },
+  { "left": "salud", "right": "trabajo", "prompt": "¿Cuidarte o empujar productividad?" },
+  { "left": "familia", "right": "autonomia", "prompt": "¿Presencia familiar o espacio propio?" }
+]
